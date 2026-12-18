@@ -219,7 +219,7 @@ nav_order: 3
       id: "inferencebench",
       title: "InferenceBench: A Benchmark for Open-Ended LLM Inference Optimization by AI Agents",
       authors: "Jehyeok Yeon, Ben Rank, Maksym Andriushchenko",
-      year: 2026, venue: "ICML 2026 AIWILD Workshop (Spotlight)",
+      year: 2026, venue: "ICLR 2027; ICML 2026 AIWILD Workshop (Spotlight)",
       themes: ["Long Horizon Agents", "Evaluation & Benchmarks", "Agentic AI"],
       links: { website: "https://inferencebench.ai/", publications: "/publications/" }
     },
@@ -235,7 +235,7 @@ nav_order: 3
       id: "saturation",
       title: "Evaluating Model Capabilities After Benchmark Saturation",
       authors: "Morio Hamada, Jehyeok Yeon, Matteo Migliarini, Justin Olive, Magda Dubois",
-      year: 2026, venue: "Preprint",
+      year: 2026, venue: "ICLR 2027",
       themes: ["Evaluation & Benchmarks"],
       links: { arxiv: "https://arxiv.org/abs/2610.20667", publications: "/publications/" }
     }
