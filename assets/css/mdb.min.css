@@ -24,6 +24,18 @@
  * 
  *   Attribution: Animate CSS, Twitter Bootstrap, Materialize CSS, Normalize CSS, Waves JS, WOW JS, Toastr, Chart.js
  */
+.red {
+  background-color: #f44336 !important;
+}
+.blue {
+  background-color: #2196f3 !important;
+}
+.green {
+  background-color: #4caf50 !important;
+}
+.black {
+  background-color: #000 !important;
+}
 .white {
   background-color: #fff !important;
 }
@@ -143,6 +155,36 @@ a.waves-light {
  *
  * Copyright (c) 2018 Daniel Eden
  */
+.animated {
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
+}
+.animated.fast {
+  -webkit-animation-duration: 800ms;
+  animation-duration: 800ms;
+}
+.animated.faster {
+  -webkit-animation-duration: 500ms;
+  animation-duration: 500ms;
+}
+.animated.slow {
+  -webkit-animation-duration: 2s;
+  animation-duration: 2s;
+}
+.animated.slower {
+  -webkit-animation-duration: 3s;
+  animation-duration: 3s;
+}
+@media (prefers-reduced-motion) {
+  .animated {
+    -webkit-transition: none !important;
+    transition: none !important;
+    -webkit-animation: unset !important;
+    animation: unset !important;
+  }
+}
 @-webkit-keyframes fadeIn {
   from {
     opacity: 0;
@@ -415,6 +457,12 @@ a.waves-light {
     transform: translate3d(0, -4px, 0);
   }
 }
+.bounce {
+  -webkit-transform-origin: center bottom;
+  transform-origin: center bottom;
+  -webkit-animation-name: bounce;
+  animation-name: bounce;
+}
 @-webkit-keyframes flash {
   from,
   50%,
@@ -464,6 +512,10 @@ a.waves-light {
     -webkit-transform: scale3d(1, 1, 1);
     transform: scale3d(1, 1, 1);
   }
+}
+.pulse {
+  -webkit-animation-name: pulse;
+  animation-name: pulse;
 }
 @-webkit-keyframes rubberBand {
   from {
@@ -668,6 +720,12 @@ a.waves-light {
     -webkit-transform: rotate3d(0, 0, 1, 0deg);
     transform: rotate3d(0, 0, 1, 0deg);
   }
+}
+.swing {
+  -webkit-transform-origin: top center;
+  transform-origin: top center;
+  -webkit-animation-name: swing;
+  animation-name: swing;
 }
 @-webkit-keyframes tada {
   from {
@@ -3261,6 +3319,17 @@ body.scrollable {
     color: #495057;
     background: transparent;
   }
+}
+.note {
+  padding: 10px;
+  border-left: 6px solid;
+  border-radius: 5px;
+}
+.note strong {
+  font-weight: 600;
+}
+.note p {
+  font-weight: 500;
 }
 .list-group .list-group-item:first-child {
   border-top-left-radius: 0.125rem;
