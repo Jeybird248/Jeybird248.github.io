@@ -107,16 +107,24 @@
               {% endif %}
             {% endif %}
           {% endfor %}
-          {% if site.enable_darkmode %}
-            <!-- Toogle theme mode -->
-            <li class="toggle-container">
+          <li class="nav-item navbar-controls{% if page.url == '/games/' %} active{% endif %}">
+            <a
+              class="nav-link games-link"
+              href="{{ '/games/' | relative_url }}"
+              aria-label="Games"
+              title="Games"
+              {% if page.url == '/games/' %}aria-current="page"{% endif %}
+            >
+              <i class="ti ti-device-gamepad-2" aria-hidden="true"></i>
+            </a>
+            {% if site.enable_darkmode %}
               <button id="light-toggle" title="Change theme">
                 <i class="ti ti-sun-moon" id="light-toggle-system"></i>
                 <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
                 <i class="ti ti-sun-filled" id="light-toggle-light"></i>
               </button>
-            </li>
-          {% endif %}
+            {% endif %}
+          </li>
         </ul>
       </div>
     </div>
