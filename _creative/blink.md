@@ -1,8 +1,9 @@
 ---
 layout: post
-title: "Creative: Blink and You'll Miss It"
+title: "Blink and You'll Miss It"
 date: 2025-06-21
-categories: creative
+description: A minimalist time-capsule journal for moments you would otherwise miss
+related_posts: false
 tags: [time, attention, creative-writing]
 thumbnail:
 ---
@@ -18,13 +19,13 @@ When we're inundated daily with endless streams of global news, it's tempting to
 That's why I created **Blink**. I needed a personal space to capture these transient thoughts, feelings, and observations in their raw form. In the past, I'd revisit journal entries from middle school and high school, deleting or editing moments I felt were "cringe" or insignificant. But looking back, I now realize those entries were honest reflections of my true self at the time, memories and emotions worth preserving, even if they feel awkward later.
 
 <p align="center">
-  <img src="../../../assets/img/blink_1.png" width="800"/>
+  <img src="/assets/img/blink_1.png" width="800"/>
 </p>
 
 The playlist songs I loved in middle school bring back warm, comforting memories today. Those seemingly trivial or embarrassing moments are essential parts of who I am. **Blink** is designed precisely to honor this truth: a minimalist, time-capsule journaling experience where entries lock permanently after 60 seconds---no edits, no deletions. It encourages authenticity, preserving the messy, beautiful, fleeting parts of life.
 
 <p align="center">
-  <img src="../../../assets/img/blink_2.png" width="800"/>
+  <img src="/assets/img/blink_2.png" width="800"/>
 </p>
 
 While I made this for myself and some friends, feel free to experience Blink for yourself, and celebrate the moments that make you uniquely you.

@@ -141,6 +141,9 @@ related_blog_posts:
 # -----------------------------------------------------------------------------
 
 collections:
+  creative:
+    output: true
+    permalink: /creative/:name/
   news:
     defaults:
       layout: post
@@ -240,7 +243,7 @@ jekyll-archives:
     category: "/blog/category/:name/"
 
 display_tags: [] # these tags will be displayed on the front page of your blog
-display_categories: ["reflection", "research", "opinion", "creative"] # these categories will be displayed on the front page of your blog
+display_categories: ["reflection", "research", "opinion"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar

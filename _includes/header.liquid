@@ -107,13 +107,13 @@
               {% endif %}
             {% endif %}
           {% endfor %}
-          <li class="nav-item navbar-controls{% if page.url == '/games/' %} active{% endif %}">
+          <li class="nav-item navbar-controls{% if page.url contains '/creative/' %} active{% endif %}">
             <a
-              class="nav-link games-link"
-              href="{{ '/games/' | relative_url }}"
-              aria-label="Games"
-              title="Games"
-              {% if page.url == '/games/' %}aria-current="page"{% endif %}
+              class="nav-link creative-link"
+              href="{{ '/creative/' | relative_url }}"
+              aria-label="Creative work"
+              title="Creative work"
+              {% if page.url == '/creative/' %}aria-current="page"{% endif %}
             >
               <i class="ti ti-device-gamepad-2" aria-hidden="true"></i>
             </a>
