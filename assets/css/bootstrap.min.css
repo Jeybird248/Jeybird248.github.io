@@ -489,23 +489,36 @@ pre code {
   vertical-align: top;
   border-top: 1px solid #dee2e6;
 }
+.table thead th {
+  vertical-align: bottom;
+  border-bottom: 2px solid #dee2e6;
+}
+.table tbody + tbody {
+  border-top: 2px solid #dee2e6;
+}
 .table-sm td,
 .table-sm th {
   padding: 0.3rem;
 }
-
+.table-borderless tbody + tbody,
 .table-borderless td,
-.table-borderless th {
+.table-borderless th,
+.table-borderless thead th {
   border: 0;
+}
+.table-hover tbody tr:hover {
+  color: #212529;
+  background-color: rgba(0, 0, 0, 0.075);
 }
 .table-dark,
 .table-dark > td,
 .table-dark > th {
   background-color: #c6c8ca;
 }
-
+.table-dark tbody + tbody,
 .table-dark td,
-.table-dark th {
+.table-dark th,
+.table-dark thead th {
   border-color: #95999c;
 }
 .table-hover .table-dark:hover {
@@ -520,8 +533,13 @@ pre code {
   background-color: #343a40;
 }
 .table-dark td,
-.table-dark th {
+.table-dark th,
+.table-dark thead th {
   border-color: #454d55;
+}
+.table-dark.table-hover tbody tr:hover {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.075);
 }
 .table-responsive {
   display: block;
@@ -1718,9 +1736,10 @@ a.close.disabled {
   .table-dark {
     color: inherit;
   }
-  
+  .table-dark tbody + tbody,
   .table-dark td,
-  .table-dark th {
+  .table-dark th,
+  .table-dark thead th {
     border-color: #dee2e6;
   }
 }
